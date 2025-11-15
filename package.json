@@ -1,0 +1,33 @@
+{
+  "name": "ZMK-Config-Assistant",
+  "productName": "ZMK-Config-Assistant",
+  "version": "0.0.1",
+  "description": "Configuration app to assist in creating ZMK firmware with a GUI",
+  "main": ".vite/build/main.js",
+  "scripts": {
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "publish": "electron-forge publish",
+    "lint": "eslint --ext .ts,.tsx my-app"
+  },
+  "keywords": [],
+  "author": {
+    "name": "Chang Cai",
+    "email": "ccaidev@gmail.com"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@electron-forge/plugin-vite": "^7.10.2",
+    "@types/electron-squirrel-startup": "^1.0.2",
+    "@typescript-eslint/eslint-plugin": "^5.62.0",
+    "@typescript-eslint/parser": "^5.62.0",
+    "eslint": "^8.57.1",
+    "eslint-plugin-import": "^2.32.0",
+    "typescript": "~4.5.4",
+    "vite": "^5.4.21"
+  },
+  "dependencies": {
+    "electron-squirrel-startup": "^1.0.1"
+  }
+}
